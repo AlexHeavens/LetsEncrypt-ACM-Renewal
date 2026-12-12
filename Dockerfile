@@ -1,4 +1,4 @@
-FROM --platform=linux/amd64 certbot/dns-route53:v5.10.0
+FROM --platform=linux/amd64 certbot/dns-route53:v5.11.0
 
 # EMAIL,DOMAIN,AWS_REGION,AWS_ACCESS_KEY_ID,AWS_SECRET_ACCESS_KEY,AWS_SESSION_TOKEN
 
